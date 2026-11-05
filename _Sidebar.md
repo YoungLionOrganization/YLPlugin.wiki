@@ -3,6 +3,7 @@
 * [Home](https://github.com/YoungLionOrganization/YLPlugin/wiki/Home)
 * [Getting Started](https://github.com/YoungLionOrganization/YLPlugin/wiki/Getting-Started)
 * [Installation and Builds](https://github.com/YoungLionOrganization/YLPlugin/wiki/Installation-and-Builds)
+* [Metadata-Only Reads](https://github.com/YoungLionOrganization/YLPlugin/wiki/Metadata-Only-Reads)
 * [Container and Profile](https://github.com/YoungLionOrganization/YLPlugin/wiki/Container-and-Profile)
 * [Authoring Plugins](https://github.com/YoungLionOrganization/YLPlugin/wiki/Authoring-Plugins)
 

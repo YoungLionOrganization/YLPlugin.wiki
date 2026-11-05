@@ -11,44 +11,48 @@
       "rendered_sha256": "c7add6a043eced888ff3d9b4e577e500ef530d4ecad518f0959530774118df7e"
     },
     "CLI-Cookbook.md": {
-      "source_sha256": "a004156c06f26b3d7c42bf9ce5ef951af6f3d683c87d2035efe30939ac80cc14",
-      "rendered_sha256": "46fab5d3d55dc5a0dec246c7153048ba8f174b928eac84a88bc42137c261c105"
+      "source_sha256": "64f6952020cf1718f4c41c1cfb51611f58d030dcf33af5ca57d516db1fad710b",
+      "rendered_sha256": "a117ae680456f4422986de29e219e10c83e987599f23bd9d24ff94503408bc30"
     },
     "Container-and-Profile.md": {
-      "source_sha256": "1096fa303b57294aaf66395f638d20d44204c8f2e9bb1c040479449994f391b0",
-      "rendered_sha256": "f1e53d0ea875c2e4e0c96429bef092923f966b2765b2435960739f08b3788471"
+      "source_sha256": "50920bb747b3e4440aef2f17a0e29ada16ad73c40e654c3c716664b6350536a5",
+      "rendered_sha256": "b05aa61d0c05ad17f6c4607bce0564f65ecc08a3c909392d5a5dc4ac02a426ba"
     },
     "FAQ.md": {
-      "source_sha256": "5ef828335becc402ad0d9cdfeb1e024c02f05ff6c617d52409becd11b402d024",
-      "rendered_sha256": "c664699e54c11593e1f300a6b34c6063077c77a563b1dc9b4674022e87490ce7"
+      "source_sha256": "a295db11fd71919ee940d267ef2406267a34587b90223018e9b628beadb8461f",
+      "rendered_sha256": "fcf38ee946d83eb09d5730f55d446906c5ba43faa1e18754e2ad5f7b4b76452e"
     },
     "Getting-Started.md": {
       "source_sha256": "0389e3d176ae32699250ceaef2eb1f69531c17077b731f7db623941fdb731436",
       "rendered_sha256": "bb1770701f51c1e1ad70334f5173bcdaa52991fbf94b119f2710fe9e27e69c5a"
     },
     "Home.md": {
-      "source_sha256": "4e82b86ebab1ae99c210c2d2e14f4a89a8a79e35675052e1246846ef029c914a",
-      "rendered_sha256": "406d6ddf8b70054e463627e897a63fd6b65a6d4ee4fedf66bcf4d8d307515ef1"
+      "source_sha256": "d35b6ff75618a7b86c16bdb5d6dbfeefb66f594c49d0dda24283c051cc27cf7d",
+      "rendered_sha256": "262c67e8ded0876208d10a9b7658b3a723b088eeb5f96c8ca2579dc37c7cf750"
     },
     "Host-Integration.md": {
-      "source_sha256": "b549a3d2259e8c021685e1a16a64c4e66deea1df561c3a5480ad955db7721c1d",
-      "rendered_sha256": "a51d094672a101ef45fd5a6c2cc4e9e098f2eb095fe981f656f481be66458f71"
+      "source_sha256": "04719427a8fa21ef14ea13ab4b2a85d3069c046a69c7aa7cc471e1f2acaee738",
+      "rendered_sha256": "e5ed5bef74bf50534b1a7e35ba94e1a8b967df183a0d6f8ed798310e510ec6cb"
     },
     "Installation-and-Builds.md": {
-      "source_sha256": "04d956f0d681674dcfe3f0a6179475e3bcafde0fd32b0b1c6e6bf4411da3be5f",
-      "rendered_sha256": "2b8cc04b4a903a592ed420e4194c72a1656e1e156d1c0b5cb427fccdbcf9491f"
+      "source_sha256": "a2793c0b991283be706a8039a29d0fc152653eac686f4b32427e9bc53aac2662",
+      "rendered_sha256": "450fb55be48a8600bfd084eccb2090790044fb7f29eb199cc302412ae6b2edbf"
     },
     "Java-and-Kotlin.md": {
-      "source_sha256": "27bc0d01481587f05cfcfd9ed8f7995e4828296ef05db259f805dfcc7d5888ba",
-      "rendered_sha256": "9fcd6ff6981a03f747b27d12a26daf446196a197ec85f3228fac65e8ba646f73"
+      "source_sha256": "7067f52697eca59ea1df15ea332ad7316e8f77604387f99033b0c44d76b09ec3",
+      "rendered_sha256": "55b1076eb4b5e3fc094d7054f39640eabbf6706322e3ac4c7a1bcfd5f1c48a5b"
     },
     "JavaScript-and-TypeScript.md": {
-      "source_sha256": "3fcc48322cf245425a0f60d9ec827a2f04c6fcef40cb07f8b4096f7d79542b5c",
-      "rendered_sha256": "c8e990484dba3923b9d71bcdf5b86b6d0cc3fad8ebd45a789fd30f067012c3d4"
+      "source_sha256": "6fcd3c3af2e7935287f8d870eb52279a506c9323cbb72525dae040d4bdadde1b",
+      "rendered_sha256": "9018a2dcf9250e75c05237fd9cf7043ea3ef45539873acce387224374b19efb9"
     },
     "Licensing-and-Sources.md": {
       "source_sha256": "60fee7f7ce615cf612f6406348e49b970ae9274d1e7ef679e5464146d42520f0",
       "rendered_sha256": "c9c0a4ca093af3bcac7c844c2e7664a753432238758801459f1c21534433fbc7"
+    },
+    "Metadata-Only-Reads.md": {
+      "source_sha256": "b18dbecca34ca26bd543fc1e1b8cd66d6d58b5e5b40f4ce0f137b3e7c500e0c4",
+      "rendered_sha256": "7e31669d35841792852e5b91275560eece96a7a383e29ef20a1d9d8c71c875a8"
     },
     "Performance-and-Limits.md": {
       "source_sha256": "4ab1267f475ab448c6c655f0b074770603e3e8c3719c1f26baf75e5ee1f26b27",
@@ -63,8 +67,8 @@
       "rendered_sha256": "26e7a0cceb4c26f91e66ed569f09a52b03a6bd2b2b3188c3ac88808b98d96eb2"
     },
     "Python-SDK.md": {
-      "source_sha256": "0df6da2539d36f4fafabe7927885373f59ad5baeb16feb8b2cf3bea98ec620a8",
-      "rendered_sha256": "2a6be02610e14b578bc73cccce3663400d42f48f60a408e7051a3e0a38b5fbeb"
+      "source_sha256": "cec943b47d83581fbfc62f25f155663f4b9812f7e518803fdf3742625e9a60e0",
+      "rendered_sha256": "035a6ba70bf3590cb7f1038380eaac2fe8872b2e4b1803c642a16ff045f0272d"
     },
     "Qt-RCC-and-Migration.md": {
       "source_sha256": "ca56778276d711da3fa49d01f1d9e26b9ebf0cedb8eafc626e16dc632be78e3f",
@@ -95,9 +99,9 @@
       "rendered_sha256": "0e3719af4504c9adb462bc338431fdd7162a35c02c87189c49df27d78978ec46"
     },
     "_Sidebar.md": {
-      "source_sha256": "e7cff192f9701a03d00fbb5d5542f8d1c67f85d4e7c16f8168e61797217ca2b1",
-      "rendered_sha256": "8e7975947c7b62e3bfba0a4c72b01709fdbf51ad43ae6e4b74bcf268c7e0b944"
+      "source_sha256": "23a913ed77686c5e0eb878040577fc3199351be4dbecd862de831bced1c6127a",
+      "rendered_sha256": "783b2f4a1425f8816aa075652cd031fd23543ba049da2781b62b7df9b4459e8e"
     }
   },
-  "source_commit": "187ff9d2f24db82f63bc1f2859fd47f140ec52a9"
+  "source_commit": "e1b2ed7a8638e825cbdb9989c342276703405f36"
 }
