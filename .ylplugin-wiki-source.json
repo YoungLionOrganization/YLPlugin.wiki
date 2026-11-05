@@ -1,0 +1,103 @@
+{
+  "repository": "https://github.com/YoungLionOrganization/YLPlugin",
+  "license": "LGPL-3.0-only",
+  "license_files": {
+    "LICENSE": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118",
+    "COPYING": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  "pages": {
+    "Authoring-Plugins.md": {
+      "source_sha256": "1b0ed0e82d6efa37734274217f9f086d6cfd9084216f56712c2f04547b3496c6",
+      "rendered_sha256": "c7add6a043eced888ff3d9b4e577e500ef530d4ecad518f0959530774118df7e"
+    },
+    "CLI-Cookbook.md": {
+      "source_sha256": "a004156c06f26b3d7c42bf9ce5ef951af6f3d683c87d2035efe30939ac80cc14",
+      "rendered_sha256": "46fab5d3d55dc5a0dec246c7153048ba8f174b928eac84a88bc42137c261c105"
+    },
+    "Container-and-Profile.md": {
+      "source_sha256": "1096fa303b57294aaf66395f638d20d44204c8f2e9bb1c040479449994f391b0",
+      "rendered_sha256": "f1e53d0ea875c2e4e0c96429bef092923f966b2765b2435960739f08b3788471"
+    },
+    "FAQ.md": {
+      "source_sha256": "5ef828335becc402ad0d9cdfeb1e024c02f05ff6c617d52409becd11b402d024",
+      "rendered_sha256": "c664699e54c11593e1f300a6b34c6063077c77a563b1dc9b4674022e87490ce7"
+    },
+    "Getting-Started.md": {
+      "source_sha256": "0389e3d176ae32699250ceaef2eb1f69531c17077b731f7db623941fdb731436",
+      "rendered_sha256": "bb1770701f51c1e1ad70334f5173bcdaa52991fbf94b119f2710fe9e27e69c5a"
+    },
+    "Home.md": {
+      "source_sha256": "4e82b86ebab1ae99c210c2d2e14f4a89a8a79e35675052e1246846ef029c914a",
+      "rendered_sha256": "406d6ddf8b70054e463627e897a63fd6b65a6d4ee4fedf66bcf4d8d307515ef1"
+    },
+    "Host-Integration.md": {
+      "source_sha256": "b549a3d2259e8c021685e1a16a64c4e66deea1df561c3a5480ad955db7721c1d",
+      "rendered_sha256": "a51d094672a101ef45fd5a6c2cc4e9e098f2eb095fe981f656f481be66458f71"
+    },
+    "Installation-and-Builds.md": {
+      "source_sha256": "04d956f0d681674dcfe3f0a6179475e3bcafde0fd32b0b1c6e6bf4411da3be5f",
+      "rendered_sha256": "2b8cc04b4a903a592ed420e4194c72a1656e1e156d1c0b5cb427fccdbcf9491f"
+    },
+    "Java-and-Kotlin.md": {
+      "source_sha256": "27bc0d01481587f05cfcfd9ed8f7995e4828296ef05db259f805dfcc7d5888ba",
+      "rendered_sha256": "9fcd6ff6981a03f747b27d12a26daf446196a197ec85f3228fac65e8ba646f73"
+    },
+    "JavaScript-and-TypeScript.md": {
+      "source_sha256": "3fcc48322cf245425a0f60d9ec827a2f04c6fcef40cb07f8b4096f7d79542b5c",
+      "rendered_sha256": "c8e990484dba3923b9d71bcdf5b86b6d0cc3fad8ebd45a789fd30f067012c3d4"
+    },
+    "Licensing-and-Sources.md": {
+      "source_sha256": "60fee7f7ce615cf612f6406348e49b970ae9274d1e7ef679e5464146d42520f0",
+      "rendered_sha256": "c9c0a4ca093af3bcac7c844c2e7664a753432238758801459f1c21534433fbc7"
+    },
+    "Performance-and-Limits.md": {
+      "source_sha256": "4ab1267f475ab448c6c655f0b074770603e3e8c3719c1f26baf75e5ee1f26b27",
+      "rendered_sha256": "81cd838e5f9b248f0fcbe1820b867c8a2ac9cdc6c53e26bd7f37b8b7fc5c5743"
+    },
+    "Permissions-and-Preflight.md": {
+      "source_sha256": "43120816ec5f937a662072d24fd9fbf57e104f5ca1888e9177962491ddb4a44b",
+      "rendered_sha256": "6ea59e39defb1a7df3addbbbe3fbd43731d35faba2ab3534ca32ebea11e59af3"
+    },
+    "Publishing-and-Maintenance.md": {
+      "source_sha256": "7b84f219203a0c0b6530eaf921089797fb15346e90394bcacb1bc09b15aa2b89",
+      "rendered_sha256": "26e7a0cceb4c26f91e66ed569f09a52b03a6bd2b2b3188c3ac88808b98d96eb2"
+    },
+    "Python-SDK.md": {
+      "source_sha256": "0df6da2539d36f4fafabe7927885373f59ad5baeb16feb8b2cf3bea98ec620a8",
+      "rendered_sha256": "2a6be02610e14b578bc73cccce3663400d42f48f60a408e7051a3e0a38b5fbeb"
+    },
+    "Qt-RCC-and-Migration.md": {
+      "source_sha256": "ca56778276d711da3fa49d01f1d9e26b9ebf0cedb8eafc626e16dc632be78e3f",
+      "rendered_sha256": "066144f3478282eebcf41dd7692a49592f3c344492a94a96b627cf02700d9081"
+    },
+    "Runtime-Adapters.md": {
+      "source_sha256": "a93448d60bf1bb1597cda23a3345df6242e809991e0d49bde09b2c7f45529a38",
+      "rendered_sha256": "45a8f1a717b576675cce518dd396a5eea56bd1bcc73c28b0dcd8dfd17b5c9a8b"
+    },
+    "Signing-and-Encryption.md": {
+      "source_sha256": "0e97823b4ff3a2da6e40befca660fcb0664dbb1834087838cd3123351559d297",
+      "rendered_sha256": "af4e949fc41782a6c15bf09ad5300b0e23fcc7d22aa127c859f9d67a3534a4f0"
+    },
+    "Support-and-Community.md": {
+      "source_sha256": "43f9abc4f830eae5985acde73678273f3585067e4a66fff5c160cb097a146da7",
+      "rendered_sha256": "905845ee156a849742c64f2406faecf0ad7e2334097baf036a4799bc996835e1"
+    },
+    "Testing-and-Contributing.md": {
+      "source_sha256": "509e13b0c65233e2723be909cf95375b51ff32e04f00244cd140c21bcda9966d",
+      "rendered_sha256": "9a38dc2943e56bf7a86e14a5525598e487cf80c36deea23732393d510cf2570c"
+    },
+    "Troubleshooting.md": {
+      "source_sha256": "a6a922fdeb829063be77197d4e95fa6832af2bcaac100d3abfbab0279a941ef2",
+      "rendered_sha256": "40495d6907ec744a7f1985d9aa31c55b946a0264957b78c86ebfe88c823957f4"
+    },
+    "_Footer.md": {
+      "source_sha256": "7a605111e9d890d58373e80af2648097cba692b4b6e0ac2a9d0bbe9555ba6ecd",
+      "rendered_sha256": "0e3719af4504c9adb462bc338431fdd7162a35c02c87189c49df27d78978ec46"
+    },
+    "_Sidebar.md": {
+      "source_sha256": "e7cff192f9701a03d00fbb5d5542f8d1c67f85d4e7c16f8168e61797217ca2b1",
+      "rendered_sha256": "8e7975947c7b62e3bfba0a4c72b01709fdbf51ad43ae6e4b74bcf268c7e0b944"
+    }
+  },
+  "source_commit": "187ff9d2f24db82f63bc1f2859fd47f140ec52a9"
+}
