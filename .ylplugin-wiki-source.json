@@ -27,8 +27,8 @@
       "rendered_sha256": "bb1770701f51c1e1ad70334f5173bcdaa52991fbf94b119f2710fe9e27e69c5a"
     },
     "Home.md": {
-      "source_sha256": "d35b6ff75618a7b86c16bdb5d6dbfeefb66f594c49d0dda24283c051cc27cf7d",
-      "rendered_sha256": "262c67e8ded0876208d10a9b7658b3a723b088eeb5f96c8ca2579dc37c7cf750"
+      "source_sha256": "5e10b6af9b48e6e345eeca33d58b6e1169c75005c07237590d57e54b0e5bcbac",
+      "rendered_sha256": "d0f0f3a2b586992ac304b3fd884ce5b4167eb7ceecc11d1b79656be448ee703a"
     },
     "Host-Integration.md": {
       "source_sha256": "04719427a8fa21ef14ea13ab4b2a85d3069c046a69c7aa7cc471e1f2acaee738",
@@ -103,5 +103,5 @@
       "rendered_sha256": "783b2f4a1425f8816aa075652cd031fd23543ba049da2781b62b7df9b4459e8e"
     }
   },
-  "source_commit": "e1b2ed7a8638e825cbdb9989c342276703405f36"
+  "source_commit": "4a3f564f2cfd6e96698b1abc46459a7d9483480b"
 }
