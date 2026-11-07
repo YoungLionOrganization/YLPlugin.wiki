@@ -27,8 +27,8 @@
       "rendered_sha256": "bb1770701f51c1e1ad70334f5173bcdaa52991fbf94b119f2710fe9e27e69c5a"
     },
     "Home.md": {
-      "source_sha256": "5e10b6af9b48e6e345eeca33d58b6e1169c75005c07237590d57e54b0e5bcbac",
-      "rendered_sha256": "d0f0f3a2b586992ac304b3fd884ce5b4167eb7ceecc11d1b79656be448ee703a"
+      "source_sha256": "7509017c419a8a47736b31d11138a3eb8fec104ec9c0dc22d6317f7d6e9481fa",
+      "rendered_sha256": "40e48c6901fd21b8eb9386bbe48d2ae43ea35f1a76fdde4724881666cccd4d06"
     },
     "Host-Integration.md": {
       "source_sha256": "04719427a8fa21ef14ea13ab4b2a85d3069c046a69c7aa7cc471e1f2acaee738",
@@ -51,8 +51,8 @@
       "rendered_sha256": "c9c0a4ca093af3bcac7c844c2e7664a753432238758801459f1c21534433fbc7"
     },
     "Metadata-Only-Reads.md": {
-      "source_sha256": "b18dbecca34ca26bd543fc1e1b8cd66d6d58b5e5b40f4ce0f137b3e7c500e0c4",
-      "rendered_sha256": "7e31669d35841792852e5b91275560eece96a7a383e29ef20a1d9d8c71c875a8"
+      "source_sha256": "6fcc0f47822b7e584d87d045f2164f3f1c9f5487634b3984d6500ae6b5eff27c",
+      "rendered_sha256": "625e364f95fed3d8e64f56145b945dcf7571e7025f80b0411774f41acd3114da"
     },
     "Performance-and-Limits.md": {
       "source_sha256": "4ab1267f475ab448c6c655f0b074770603e3e8c3719c1f26baf75e5ee1f26b27",
@@ -73,6 +73,10 @@
     "Qt-RCC-and-Migration.md": {
       "source_sha256": "ca56778276d711da3fa49d01f1d9e26b9ebf0cedb8eafc626e16dc632be78e3f",
       "rendered_sha256": "066144f3478282eebcf41dd7692a49592f3c344492a94a96b627cf02700d9081"
+    },
+    "Roadmap.md": {
+      "source_sha256": "d247325a3ebb12b1ff25991ba50892d646b409d7f8faa04fbac9def8444c6c92",
+      "rendered_sha256": "d2fcb1a67563f298b1d4ef6942a111b3cd2b574a618a7ce8590b5de6ffb28b4c"
     },
     "Runtime-Adapters.md": {
       "source_sha256": "a93448d60bf1bb1597cda23a3345df6242e809991e0d49bde09b2c7f45529a38",
@@ -99,9 +103,9 @@
       "rendered_sha256": "0e3719af4504c9adb462bc338431fdd7162a35c02c87189c49df27d78978ec46"
     },
     "_Sidebar.md": {
-      "source_sha256": "23a913ed77686c5e0eb878040577fc3199351be4dbecd862de831bced1c6127a",
-      "rendered_sha256": "783b2f4a1425f8816aa075652cd031fd23543ba049da2781b62b7df9b4459e8e"
+      "source_sha256": "cf092bb2061e236094babe7dc6a6be5d280b6b955a334fc0a95a369c176cb258",
+      "rendered_sha256": "4fa39c46410fb9c197adf43e76a9f50b96aa000871c8a021dc6afedbe902f8e6"
     }
   },
-  "source_commit": "4a3f564f2cfd6e96698b1abc46459a7d9483480b"
+  "source_commit": "b331c8862365e292cba1f2206ed206eeeae4ebd5"
 }

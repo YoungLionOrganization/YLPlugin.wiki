@@ -27,6 +27,7 @@
 
 ## Maintainers
 
+* [Roadmap and Presentation Assets](https://github.com/YoungLionOrganization/YLPlugin/wiki/Roadmap)
 * [Testing and Contributing](https://github.com/YoungLionOrganization/YLPlugin/wiki/Testing-and-Contributing)
 * [Publishing and Maintenance](https://github.com/YoungLionOrganization/YLPlugin/wiki/Publishing-and-Maintenance)
 * [Licensing and Sources](https://github.com/YoungLionOrganization/YLPlugin/wiki/Licensing-and-Sources)
