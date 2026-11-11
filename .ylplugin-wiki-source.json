@@ -27,8 +27,8 @@
       "rendered_sha256": "878e11d08ff4df57e4299734f276d2833650af7d21a79320558df16b7c28817e"
     },
     "Home.md": {
-      "source_sha256": "f1b393a6ccfd33af57c318723cde48f3ee33b9373d5c01873b2e030024aee15f",
-      "rendered_sha256": "c72a53f340ea4ba7501bacfa9ba628a2f6c489423572fd9fd075d30a8a5cbd0d"
+      "source_sha256": "e83d19e65fb8fd6ca869a63df929d9871ee7f9faacc83b0ba98618bb16885626",
+      "rendered_sha256": "5724fec9e38f87ce4a870ce6b996f53513cf4a22ee71e56d0c4f8d4b019a604a"
     },
     "Host-Integration.md": {
       "source_sha256": "5905c1aa80f199aebcfe395be33ff4a71070c271ff096c0b60fb9e14ed2cfa52",
@@ -43,8 +43,8 @@
       "rendered_sha256": "d88086c96f30203bbffccfe0c9f8e697d57e3154f2e3f9246f2e4e4cd0c9e396"
     },
     "JavaScript-and-TypeScript.md": {
-      "source_sha256": "5d77afd1950cbcde999160417b80c76bb5ca07c1fc28dc07eda627857c5aff8d",
-      "rendered_sha256": "6f6f65e843de29b53e7aa14741457d9e293411c4a91b7d61db95fe00a09d30c9"
+      "source_sha256": "5ddee7dc34f20e1db63ba40d808f56a2ff8fba0fcc6f50686ca9a77e428ee6ad",
+      "rendered_sha256": "e8269cf2313963251ea2265827783b4d8b43a5a90d574db043fba584e5fee351"
     },
     "Licensing-and-Sources.md": {
       "source_sha256": "60fee7f7ce615cf612f6406348e49b970ae9274d1e7ef679e5464146d42520f0",
@@ -63,8 +63,8 @@
       "rendered_sha256": "6ea59e39defb1a7df3addbbbe3fbd43731d35faba2ab3534ca32ebea11e59af3"
     },
     "Publishing-and-Maintenance.md": {
-      "source_sha256": "5bd38655780e19942d357b5bbb9c35b92ab04d2a7dce4904e8c7f5f6c94807cd",
-      "rendered_sha256": "e071826bf2c2ac5af4c4ba25f1b28dca75fb4b3cab75f2d114245d86f9096049"
+      "source_sha256": "c0cb9573211db27cc3bed63ccc9a7bfa5ca88e9dfae1f818a5fd202eb8d8fd8a",
+      "rendered_sha256": "48ccb41afaa47cc59fe262b543e5b56dc1f25e2225bf7f9a1fa71df2b12ae916"
     },
     "Python-SDK.md": {
       "source_sha256": "2df82ac65f49b271c7cc8bc8c5cd922f29c03c72918e846ceb8b32710fb7bc86",
@@ -75,8 +75,8 @@
       "rendered_sha256": "066144f3478282eebcf41dd7692a49592f3c344492a94a96b627cf02700d9081"
     },
     "Roadmap.md": {
-      "source_sha256": "6e95bb020c76443c2b69a799949df168367644904b285ec8a9d317f63ba98f97",
-      "rendered_sha256": "cf0479f86bd8fbcc90cff4c38ee17817f4e68c8097ab362519d496ed27f2b36f"
+      "source_sha256": "b3714c6eeb249617072781e630cabeedc98ef6a2f1484216e9abd9b0364b6ec2",
+      "rendered_sha256": "999e9f5246fe657a9cedd328f25d07c16edf86cbab4b229fd331f221174ad44a"
     },
     "Runtime-Adapters.md": {
       "source_sha256": "a93448d60bf1bb1597cda23a3345df6242e809991e0d49bde09b2c7f45529a38",
@@ -99,13 +99,13 @@
       "rendered_sha256": "c2fec89d918acf21677e499d8fb69852f684f55bfcdab102f14f945f729d0d4a"
     },
     "_Footer.md": {
-      "source_sha256": "4c37484a305a80eb29ba983fae0acd3b67bf9788a1d7ee7ac0c32f1ccbf5449a",
-      "rendered_sha256": "9e2dd36c9b796fdc62363bbf56b2895be1345f9e712e317f1be40828a01c6aa1"
+      "source_sha256": "cd7178beb2e476290f9659d64ab87157ec387f5aed51712adf2ec9cb2dab1b8d",
+      "rendered_sha256": "4a97395dc85ddce91a41650d57f5031e4419e8c999da7317d66e6439b45e0ec1"
     },
     "_Sidebar.md": {
       "source_sha256": "cf092bb2061e236094babe7dc6a6be5d280b6b955a334fc0a95a369c176cb258",
       "rendered_sha256": "4fa39c46410fb9c197adf43e76a9f50b96aa000871c8a021dc6afedbe902f8e6"
     }
   },
-  "source_commit": "584ceb1c2e8cb1336eeb0c3a69259ee15d82a688"
+  "source_commit": "bb21a5fc6fe8df11d4467e4d0dfe815e9cc71bb8"
 }
